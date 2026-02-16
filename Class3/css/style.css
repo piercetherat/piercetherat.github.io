@@ -1,0 +1,79 @@
+/* this sheet is an external css style sheet that needs to be connected to all html files */
+
+body {
+    background-color: rgb(32, 51, 76);
+    color:rgb(7, 7, 73);
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    /* if the user doesn't have 1st font, use the next, if none, use any sans-serif, etc */
+    padding:0;
+    margin:0;
+}
+
+/* space inside the content box is padding (inside the box), then border, then  margin (outside of the box) */ 
+
+nav {
+    background-color: rgb(134, 155, 183);
+    color: azure;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding:20px;
+    text-align: center;
+}
+
+header {
+    background-color:rgb(32, 51, 76);
+    text-align: center;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 25px;
+    /* can use px, %, m */
+}
+
+        /* animals that are cool */
+        h1 {
+            font-size: 70px;
+            text-transform: capitalize;
+            color: rgb(215, 178, 109);
+            font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif, Geneva, Tahoma, sans-serif;
+            margin: 15px;
+        }
+        /* according to me */
+        header h3 {
+            font-size:34px;
+            text-transform: uppercase;
+            color:rgb(163, 138, 92);
+            margin: 10px;
+        }
+
+/* chiroptera */
+h2 {
+    color: black;
+    margin-bottom: 10px;
+}
+
+img {
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+article {
+    background-color: rgb(190, 182, 166);
+    width: 70%;
+    padding: 50px;
+    margin: 0 auto;
+    /* auto margin distributes the remaining horizontal space equally to both sides */
+}
+
+p {
+    font-size: 18px;
+    line-height: 30px;
+    color: black;
+}
+
+
+footer {
+    font-size: 20px;
+    background-color: rgb(9, 35, 49);
+    color: rgb(191, 162, 109);
+    text-align: center;
+    padding:50px;
+}
